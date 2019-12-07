@@ -1,3 +1,3 @@
-# Checkliste: PC oder Laptop neu einrichten
+**Das ist das Wiki zu [Checkliste: PC oder Laptop neu einrichten](https://github.com/fulgor/pc-laptop-neu-einrichten-checkliste/)**
 
-* [Backup]
+Hier finden sich Anmerkungen und Hinweise, die über die Checkliste hinaus gehen.
